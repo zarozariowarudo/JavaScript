@@ -1,9 +1,14 @@
 //document.write("<p>Hey</p>");
-
 const tBody = document.getElementById("tBody");
 
-btnClick = document.getElementById("btnCreate");
+const btnClick = document.getElementById("btnCreate");
 btnClick.onclick = createPhoneObj;
+
+const btnClear = document.getElementById("btnClear");
+btnClear.onclick = () => {
+    phoneArr = [];
+    tBody.innerHTML = "";
+};
 
 tBody.innerHTML = "";
 
