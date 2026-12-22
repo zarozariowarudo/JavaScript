@@ -1,0 +1,29 @@
+body
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+main
+{
+    width: 60%;
+}
+
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td
+{
+    border: 1px solid grey;
+    text-align: center;
+}
+
+th
+{
+    border: 2px solid red;
+    text-align: center;
+}
